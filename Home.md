@@ -1,0 +1,1 @@
+The **Job Hunter Toolkit** (JHT) provides a command-line interface to search hundreds of companies for job postings. It provides CSV, JSON and Grep-friendly output options to make feeding results into other tools simple.
